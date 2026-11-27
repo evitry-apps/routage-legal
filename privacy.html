@@ -31,13 +31,13 @@
 <body>
 <div class="wrap">
   <h1>Politique de confidentialité</h1>
-  <p class="sub">Application <strong>Routage Voile</strong> · Dernière mise à jour : 22 octobre 2026</p>
+  <p class="sub">Application <strong>Routage Voile</strong> · Dernière mise à jour : 27 novembre 2026</p>
 
   <div class="card">
   <h2>Qui propose cette app</h2>
-  <p><strong>Routage Voile</strong> est une application personnelle de routage météo pour la voile,
-  développée et opérée par <strong>Eloi Vitry</strong>. Elle n'est pas gérée par une société
-  commerciale. Contact : <a href="mailto:eloivitry@mac.com">eloivitry@mac.com</a>.</p>
+  <p><strong>Routage Voile</strong> est une application de routage météo pour la voile, éditée et
+  opérée par <strong>Eloi Vitry</strong>, personne physique, qui est le responsable du traitement de
+  tes données au sens du RGPD. Contact : <a href="mailto:eloivitry@mac.com">eloivitry@mac.com</a>.</p>
 
   <h2>Quelles données sont utilisées</h2>
   <p><strong>Identifiant de connexion (Sign in with Apple).</strong> Pour utiliser l'app, tu te
@@ -46,10 +46,20 @@
   ton nom et ton adresse e-mail. Cette information sert uniquement à te reconnaître d'une session
   à l'autre et à activer le calcul de routage sur notre serveur.</p>
 
-  <p><strong>Position GPS.</strong> Si tu utilises le bouton « Ma position », l'app lit ta position
-  pour la proposer comme point de départ. Elle n'est envoyée à aucun tiers publicitaire ; elle sert
-  uniquement au calcul du routage (localement, ou transmise à notre serveur de calcul si tu utilises
-  le moteur serveur).</p>
+  <p><strong>Position GPS.</strong> L'app ne lit ta position que si tu l'y autorises dans iOS, et
+  seulement quand elle est ouverte, jamais en arrière-plan. Elle s'en sert dans deux cas :</p>
+  <ul>
+    <li><strong>Bouton « Ma position »</strong> : ta position est proposée comme point de départ.</li>
+    <li><strong>Mode Navigation</strong> : l'app suit ton bateau sur la carte, en continu, pour
+        afficher le cap, l'écart à la route et l'heure d'arrivée. Quand elle recalcule la route (si tu
+        t'écartes, ou pour prendre une météo plus récente, environ toutes les 20 minutes), elle
+        envoie ta position du moment à notre serveur comme point de départ du calcul.</li>
+  </ul>
+  <p>Sur le serveur, la position sert au calcul puis est écartée : elle n'est enregistrée ni dans ton
+  compte ni dans les journaux, et elle n'est transmise à aucun tiers. Nous ne gardons
+  <strong>aucun historique de tes positions</strong>. Sans réseau, le calcul se fait sur l'appareil
+  et rien n'est envoyé. Tu peux retirer l'autorisation à tout moment dans Réglages iOS →
+  Routage Voile → Position.</p>
 
   <p><strong>Données météo.</strong> Pour calculer une route, l'app envoie les coordonnées de ta zone
   de navigation à notre serveur, qui lit les prévisions sur un serveur météo que nous hébergeons
@@ -57,7 +67,7 @@
   publiques de Météo-France, ECMWF, NOAA et DWD). Ces coordonnées ne sont transmises à aucun tiers et
   ne sont pas conservées : elles servent au calcul, restent au plus quelques minutes dans un cache
   temporaire, puis sont écartées. Nous comptons seulement le nombre de requêtes météo par compte, pour
-  surveiller la charge du service.</p>
+  surveiller la charge du service ; ces compteurs journaliers sont effacés au bout de 40 jours.</p>
 
   <p><strong>Recherche d'un port par son nom.</strong> Quand tu tapes le nom d'un lieu qui n'est pas
   dans la liste intégrée à l'app, ce nom est envoyé à notre serveur, qui le cherche dans une base de
@@ -83,7 +93,16 @@
   <h2>Où sont stockées les données</h2>
   <ul>
     <li>L'identifiant de connexion et l'historique de compte sont stockés sur notre serveur,
-        sous notre contrôle exclusif.</li>
+        sous notre contrôle exclusif. Ce serveur est loué à <strong>Contabo GmbH</strong>, en
+        Allemagne (Union européenne), qui l'héberge sans accéder à son contenu.</li>
+    <li><strong>Autres intermédiaires techniques.</strong> Au démarrage, l'app télécharge la liste
+        des adresses de notre serveur sur <strong>GitHub Pages</strong> (GitHub, Inc., États-Unis),
+        qui sert aussi ces pages : GitHub voit alors ton adresse IP, comme pour toute page web, mais
+        ne reçoit aucune donnée de ton compte. Si l'adresse principale ne répond pas, l'app passe
+        par un relais de secours de <strong>Tailscale</strong> (Tailscale Inc., États-Unis), qui
+        transporte la connexion chiffrée sans pouvoir la lire. Les transferts vers les États-Unis
+        reposent sur les garanties du cadre de protection des données UE–États-Unis ou sur les
+        clauses contractuelles types de la Commission européenne.</li>
     <li><strong>Création de compte.</strong> Lors de ta première connexion, ton identifiant Apple,
         ton nom et ton adresse e-mail sont enregistrés sur notre serveur afin de créer ton compte.
         Ils sont supprimés lorsque tu supprimes ton compte depuis l'app (voir « Tes droits »).</li>
@@ -101,19 +120,49 @@
   le vendeur. Nous ne connaissons ni ton numéro de carte, ni ton adresse de facturation.</p>
   <p>Ces données sont supprimées lorsque tu supprimes ton compte depuis l'app.</p>
 
+  <h2>Pourquoi nous avons le droit de les utiliser</h2>
+  <ul>
+    <li><strong>Pour te fournir le service que tu as demandé</strong> (exécution du contrat) : ton
+        compte, le calcul des routes, la météo, la recherche de lieux et la vérification de ton
+        abonnement.</li>
+    <li><strong>Avec ton accord</strong>, donné dans iOS : la lecture de ta position GPS. Tu peux le
+        retirer à tout moment.</li>
+    <li><strong>Pour un intérêt légitime</strong> : la sécurité et le dépannage du serveur (journaux
+        techniques), la surveillance de sa charge (compteurs de requêtes) et la protection contre
+        la réutilisation d'un compte supprimé (voir ci-dessous).</li>
+  </ul>
+
   <h2>Combien de temps</h2>
-  <p>La session ouverte avec Sign in with Apple est conservée sur ton appareil. Elle se renouvelle
-  automatiquement tant que ton accès est actif ; tu peux la supprimer à tout moment en te
-  déconnectant depuis les Réglages de l'app (section « Compte »), ce qui efface l'identifiant stocké
-  localement.</p>
+  <ul>
+    <li><strong>Compte</strong> (identifiant, nom, e-mail) et <strong>données d'achat</strong> :
+        tant que ton compte existe. Ils sont effacés dès que tu le supprimes.</li>
+    <li>Après suppression, nous gardons seulement l'identifiant pseudonyme fourni par Apple, avec la
+        mention « supprimé » : cela empêche qu'un numéro de compte soit réattribué à quelqu'un
+        d'autre. Cette mention ne contient ni nom, ni e-mail, ni données d'achat.</li>
+    <li><strong>Position GPS</strong> et <strong>coordonnées de calcul</strong> : pas conservées
+        (quelques minutes au plus dans un cache météo temporaire).</li>
+    <li><strong>Compteurs de requêtes</strong> : 40 jours. <strong>Journaux techniques</strong> :
+        14 jours.</li>
+    <li><strong>Session</strong> : conservée sur ton appareil. Elle se renouvelle automatiquement
+        tant que ton accès est actif ; tu peux la supprimer à tout moment en te déconnectant depuis
+        les Réglages de l'app (section « Compte »).</li>
+  </ul>
 
   <h2>Tes droits</h2>
   <p><strong>Supprimer ton compte depuis l'app.</strong> Va dans <strong>Réglages → Compte →
   Supprimer mon compte</strong>. Après confirmation, ton compte et les données associées — y compris
   une éventuelle demande d'accès non aboutie — sont effacés de notre serveur, et tu es déconnecté
   immédiatement. L'opération est définitive et ne nécessite aucune démarche auprès de nous.</p>
-  <p>Tu peux aussi nous écrire à <a href="mailto:eloivitry@mac.com">eloivitry@mac.com</a> pour toute
-  demande d'accès, de rectification ou de suppression.</p>
+  <p>Tu peux aussi nous écrire à <a href="mailto:eloivitry@mac.com">eloivitry@mac.com</a> pour
+  exercer tes droits d'accès, de rectification, de suppression, de limitation, d'opposition et de
+  portabilité, ou pour retirer ton accord. Nous répondons dans un délai d'un mois.</p>
+  <p>Si tu estimes que tes droits ne sont pas respectés, tu peux adresser une réclamation à la
+  <a href="https://www.cnil.fr/fr/plaintes" rel="noopener">CNIL</a> (Commission nationale de
+  l'informatique et des libertés), ou à l'autorité de protection des données de ton pays.</p>
+
+  <h2>Modifications</h2>
+  <p>Nous mettrons cette politique à jour si l'app change sa manière d'utiliser tes données. La date
+  de mise à jour figure en tête de page.</p>
 
   <h2>Contact</h2>
   <p>Pour toute question relative à cette politique ou à tes données :
